@@ -1,0 +1,209 @@
+@media (min-width: 1024px) {
+  .top-navigation .trigram {
+    display: none;
+  }
+
+  .top-navigation ul li a:hover,
+  .top-navigation .trigram:hover {
+    color: #434343;
+  }
+
+  .teammate-social-icons > div:hover {
+    background-color: #969696;
+    cursor: pointer;
+  }
+
+  footer .social-icons div:hover {
+    color: white;
+    cursor: pointer;
+  }
+
+  footer .social-icons div:hover .icon {
+    background-color: white;
+    color: black;
+  }
+
+  .footer-contacts ul li a:hover {
+    color: white;
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 1023px) {
+  header {
+    position: fixed;
+    background-color: white;
+    top: 0;
+    left: 0;
+    right: 0;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.15);
+  }
+
+  body > section:first-of-type {
+    padding-top: 100px;
+  }
+
+  .top-navigation .trigram {
+    display: block;
+  }
+
+  .top-navigation ul {
+    display: none;
+  }
+
+  .portfolio-list {
+    flex-direction: column;
+  }
+
+  .portfolio-item {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .portfolio-img-wrapper {
+    width: 200px;
+    min-width: 200px;
+  }
+
+  .teammates-list-wrapper {
+    flex-wrap: wrap;
+  }
+
+  .teammates-list:before,
+  .teammates-list:after {
+    content: none;
+  }
+
+  .teammate {
+    width: calc(50% - 20px);
+  }
+
+  .teammate-img-wrapper {
+    width: 100%;
+  }
+
+  .teammate-data {
+    align-items: center;
+    gap: 16px;
+  }
+
+  .teammate-info .teammate-name,
+  .teammate-info .teammate-role {
+    text-align: center;
+  }
+
+  .teammate-social-icons {
+    gap: 16px;
+  }
+
+  .teammate-social-icons > div {
+    background-color: #969696;
+  }
+
+  footer .social-icons div {
+    width: max-content;
+  }
+
+  footer .social-icons span {
+    display: none;
+  }
+
+  footer .social-icons .icon {
+    background-color: white;
+  }
+
+  .footer-contacts {
+    flex-wrap: wrap;
+  }
+
+  .footer-contacts > div {
+    width: calc(50% - 15px);
+  }
+}
+
+@media (max-width: 767px) {
+  .content {
+    padding: 0 16px;
+  }
+
+  .portfolio-content,
+  .teammates-content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .portfolio-item {
+    flex-direction: column;
+  }
+
+  .portfolio-img-wrapper {
+    width: 100%;
+  }
+
+  .portfolio-item-info {
+    align-items: center;
+  }
+
+  .portfolio-item-info .item-description {
+    text-align: center;
+  }
+
+  .teammate {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding: 16px;
+    gap: 16px;
+    border: 1px solid #969696;
+  }
+
+  .teammate-img-wrapper {
+    width: 130px;
+    height: 130px;
+  }
+
+  .teammate-img-wrapper img {
+    height: 100%;
+  }
+
+  .teammates-list-wrapper {
+    gap: 16px;
+  }
+
+  .teammate-info .teammate-name,
+  .teammate-info .teammate-role {
+    text-align: left;
+  }
+
+  .teammate-data {
+    align-items: flex-start;
+  }
+
+  .content h1,
+  .content h2,
+  .content p.subtext {
+    width: 100%;
+    padding: 0;
+  }
+
+  footer .social-icons {
+    flex-direction: column;
+  }
+
+  footer .social-icons span {
+    display: inline;
+    color: white;
+  }
+
+  .footer-contacts {
+    padding-top: 40px;
+  }
+
+  .footer-contacts > div {
+    width: 100%;
+  }
+
+  .footer-content {
+    gap: 24px;
+  }
+}
